@@ -18,3 +18,11 @@ if (!('IntersectionObserver' in window)) {
 
   targets.forEach((el) => observer.observe(el));
 }
+
+// Hero video: no autoplay for people who ask for reduced motion; show controls instead.
+const heroVideo = document.querySelector('.hero__video video');
+if (heroVideo && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  heroVideo.removeAttribute('autoplay');
+  heroVideo.pause();
+  heroVideo.controls = true;
+}
