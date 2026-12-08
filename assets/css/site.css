@@ -431,7 +431,7 @@ section[id] { scroll-margin-top: 88px; }
   width: 100%;
   aspect-ratio: 3 / 4;
   object-fit: cover;
-  object-position: top left;
+  object-position: center bottom;
   border-radius: var(--radius);
   border: var(--border);
   box-shadow: var(--shadow), 0 24px 48px rgb(0 0 0 / .3);
