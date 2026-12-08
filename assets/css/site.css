@@ -479,12 +479,12 @@ section[id] { scroll-margin-top: 88px; }
 .foot__copy { color: var(--text-muted); font-size: .875rem; padding-bottom: 8px; }
 .foot__word {
   margin: 0;
-  font: 700 22.5vw/.78 var(--font-head);
+  font: 700 22.5vw/.86 var(--font-head);
   letter-spacing: -0.045em;
   text-align: center;
   white-space: nowrap;
   color: color-mix(in srgb, var(--text) 12%, transparent);
-  margin-bottom: -0.1em;
+  margin-bottom: -0.04em;
   user-select: none;
 }
 @media (min-width: 900px) {
