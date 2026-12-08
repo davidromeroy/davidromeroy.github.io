@@ -359,43 +359,6 @@ section[id] { scroll-margin-top: 88px; }
   .facts { padding-top: 72px; }
 }
 
-/* Contact */
-.contact { display: grid; gap: 20px; justify-items: start; }
-.contact h2 { margin-bottom: 0; }
-.contact__lead { color: var(--text-muted); font-size: 1.125rem; }
-.contact__mail {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  font: 700 clamp(1.375rem, 4vw, 2.5rem)/1.1 var(--font-head);
-  letter-spacing: -0.02em;
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 6px;
-  word-break: break-all;
-}
-.contact__links { list-style: none; margin: 8px 0 0; padding: 0; display: flex; gap: 12px; flex-wrap: wrap; }
-.contact__links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 0 16px;
-  border: var(--border);
-  border-radius: var(--radius-sm);
-  color: var(--text);
-  text-decoration: none;
-  transition: border-color .2s var(--ease);
-}
-.contact__links a:hover { border-color: var(--text-muted); }
-
-.footer {
-  padding-block: 32px 48px;
-  border-top: var(--border);
-  color: var(--text-muted);
-  font-size: .875rem;
-}
-
 /* Motion: rise 16px and fade, 700ms, staggered 80ms (only with JS and no reduced motion) */
 @media (prefers-reduced-motion: no-preference) {
   .js [data-reveal] {
@@ -433,4 +396,68 @@ section[id] { scroll-margin-top: 88px; }
 @media (min-width: 900px) {
   .hero:has(.hero__video) { grid-template-columns: 1fr 1.25fr; }
   .hero__video { justify-self: end; }
+}
+
+/* Ideas from the Majd reference (preview) */
+
+/* 2. What I do: rows with title left, tools right */
+.does { list-style: none; margin: 0; padding: 0; border-top: var(--border); }
+.does__row {
+  display: grid;
+  gap: 4px 24px;
+  padding: 22px 0;
+  border-bottom: var(--border);
+}
+.does__row h3 { font-size: clamp(1.25rem, 2.4vw, 1.75rem); }
+.does__row p { color: var(--text-muted); }
+@media (min-width: 768px) {
+  .does__row { grid-template-columns: 1fr auto; align-items: baseline; }
+}
+
+/* Footer: claim, links, contact, and ROMEROY as a dark watermark cut by the page edge */
+.foot {
+  margin-top: var(--section);
+  background: color-mix(in srgb, var(--bg) 70%, #000);
+  border-top: var(--border);
+  overflow: hidden;
+}
+.foot__grid { display: grid; gap: 40px; padding-block: 72px 40px; }
+.foot__claim {
+  font: 700 clamp(2rem, 4.6vw, 3.5rem)/1.05 var(--font-head);
+  letter-spacing: -0.02em;
+  max-width: 12ch;
+}
+.foot__col { display: grid; gap: 10px; align-content: start; }
+.foot__label { font: 500 1.25rem/1.2 var(--font-head); margin-bottom: 6px; }
+.foot__col > a { color: var(--text); text-decoration: none; width: fit-content; }
+.foot__col > a:hover { color: var(--accent-text); }
+.foot__pills { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.foot__pills a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-sm);
+  background: var(--text);
+  color: var(--bg);
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity .2s var(--ease);
+}
+.foot__pills a:hover { opacity: .85; }
+.foot__note { color: var(--text-muted); font-size: .875rem; margin-top: 6px; }
+#contact { scroll-margin-top: 88px; }
+.foot__copy { color: var(--text-muted); font-size: .875rem; padding-bottom: 8px; }
+.foot__word {
+  margin: 0;
+  font: 700 22.5vw/.86 var(--font-head);
+  letter-spacing: -0.045em;
+  text-align: center;
+  white-space: nowrap;
+  color: color-mix(in srgb, var(--text) 12%, transparent);
+  margin-bottom: -0.04em;
+  user-select: none;
+}
+@media (min-width: 900px) {
+  .foot__grid { grid-template-columns: 1.3fr 1fr 1fr; padding-top: 96px; }
 }
