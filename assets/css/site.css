@@ -416,3 +416,21 @@ section[id] { scroll-margin-top: 88px; }
 /* Hero with a transparent product photo instead of a framed screenshot */
 .hero__media.hero__media--wide { width: 100%; max-width: 600px; justify-self: center; }
 .hero__media--wide img { border: 0; border-radius: 0; box-shadow: none; filter: drop-shadow(0 24px 40px rgb(0 0 0 / .35)); }
+
+/* Hero visual: CAD animation of the robot David redesigned */
+.hero__video { margin: 0; width: 100%; max-width: 680px; justify-self: center; }
+.hero__video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius);
+  border: var(--border);
+  box-shadow: var(--shadow), 0 24px 48px rgb(0 0 0 / .3);
+  background: #fff;
+}
+.hero__video figcaption { margin-top: 10px; font-size: .8125rem; color: var(--text-muted); }
+@media (min-width: 900px) {
+  .hero:has(.hero__video) { grid-template-columns: 1fr 1.25fr; }
+  .hero__video { justify-self: end; }
+}
