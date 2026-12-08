@@ -417,33 +417,20 @@ section[id] { scroll-margin-top: 88px; }
 .hero__media.hero__media--wide { width: 100%; max-width: 600px; justify-self: center; }
 .hero__media--wide img { border: 0; border-radius: 0; box-shadow: none; filter: drop-shadow(0 24px 40px rgb(0 0 0 / .35)); }
 
-/* Hero visual: one piece of software and one piece of hardware, side by side */
-.hero__duo {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
+/* Hero visual: CAD animation of the robot David redesigned */
+.hero__video { margin: 0; width: 100%; max-width: 680px; justify-self: center; }
+.hero__video video {
+  display: block;
   width: 100%;
-  max-width: 640px;
-  justify-self: center;
-}
-.duo__item { margin: 0; }
-.duo__item img {
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  object-position: center bottom;
+  height: auto;
+  aspect-ratio: 16 / 9;
   border-radius: var(--radius);
   border: var(--border);
   box-shadow: var(--shadow), 0 24px 48px rgb(0 0 0 / .3);
-  background: var(--surface);
+  background: #fff;
 }
-.duo__item figcaption {
-  margin-top: 10px;
-  font-size: .8125rem;
-  color: var(--text-muted);
-}
+.hero__video figcaption { margin-top: 10px; font-size: .8125rem; color: var(--text-muted); }
 @media (min-width: 900px) {
-  .hero:has(.hero__duo) { grid-template-columns: 1fr 1.05fr; }
-  .hero__duo { justify-self: end; gap: 20px; }
-  .duo__item--low { transform: translateY(40px); }
+  .hero:has(.hero__video) { grid-template-columns: 1fr 1.25fr; }
+  .hero__video { justify-self: end; }
 }
