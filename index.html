@@ -9,9 +9,9 @@
   <link rel="alternate" hreflang="en" href="./">
   <link rel="alternate" hreflang="es" href="es/">
   <link rel="preload" href="assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/site.css?v=7">
   <script>document.documentElement.classList.add('js')</script>
-  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/site.js?v=4" defer></script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -53,6 +53,15 @@
         <video src="assets/video/qupa-cad.mp4" poster="assets/img/qupa-cad-poster.webp" width="960" height="540" autoplay muted loop playsinline preload="metadata" aria-label="CAD animation of QUPA: the dome and mirror come off, the PCB drops in, then the servos and wheels"></video>
         <figcaption>QUPA, my thesis robot: the 3D model I redesigned</figcaption>
       </figure>
+    </section>
+
+    <section class="section wrap" id="what" aria-labelledby="what-title">
+      <h2 id="what-title" data-reveal>What I do</h2>
+      <ul class="does" data-reveal>
+          <li class="does__row"><h3>Mobile apps</h3><p>Ionic, Capacitor, Angular</p></li>
+          <li class="does__row"><h3>Web apps</h3><p>React, Node.js, SQL Server</p></li>
+          <li class="does__row"><h3>Robotics and computer vision</h3><p>ROS 2, MoveIt 2, OpenCV</p></li>
+      </ul>
     </section>
 
     <section class="section wrap" id="experience" aria-labelledby="experience-title">
@@ -174,22 +183,25 @@
         <div><dt>Languages</dt><dd>Spanish (native), English (B2 reading, B1 speaking)</dd></div>
       </dl>
     </section>
-
-    <section class="section wrap contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" data-reveal>Contact</h2>
-      <p class="contact__lead" data-reveal>Email is the fastest way to reach me. Full CV on request.</p>
-      <a class="contact__mail" href="mailto:daroyane@espol.edu.ec" data-reveal>
-        <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>daroyane@espol.edu.ec
-      </a>
-      <ul class="contact__links" data-reveal>
-        <li><a href="https://www.linkedin.com/in/daroyane/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
-        <li><a href="https://github.com/davidromeroy" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
-      </ul>
-    </section>
   </main>
 
-  <footer class="footer wrap">
-    <p>© 2026 David Romero Yánez</p>
+  <footer class="foot">
+    <div class="wrap foot__grid">
+      <p class="foot__claim">Software and hardware, one system.</p>
+      <nav class="foot__col" aria-label="Footer">
+        <p class="foot__label">/Links</p>
+        <ul class="foot__pills"><li><a href="#top">Home</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+      </nav>
+      <div class="foot__col" id="contact">
+        <p class="foot__label">/Contact</p>
+        <a href="mailto:daroyane@espol.edu.ec">daroyane@espol.edu.ec</a>
+        <a href="https://www.linkedin.com/in/daroyane/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/davidromeroy" target="_blank" rel="noopener">GitHub</a>
+        <p class="foot__note">Full CV on request.</p>
+      </div>
+    </div>
+    <p class="wrap foot__copy">© 2026 David Romero Yánez</p>
+    <p class="foot__word" aria-hidden="true">ROMEROY</p>
   </footer>
 </body>
 </html>
