@@ -434,3 +434,61 @@ section[id] { scroll-margin-top: 88px; }
   .hero:has(.hero__video) { grid-template-columns: 1fr 1.25fr; }
   .hero__video { justify-self: end; }
 }
+
+/* Ideas from the Majd reference (preview) */
+
+/* 1. Statement that lights up word by word with scroll */
+.statement { padding-block: 24px var(--section); }
+.statement__text {
+  font: 700 clamp(1.75rem, 4.2vw, 3.25rem)/1.15 var(--font-head);
+  letter-spacing: -0.02em;
+  max-width: 24ch;
+}
+.statement__text .w { color: var(--text); }
+@media (prefers-reduced-motion: no-preference) {
+  .js .statement__text .w { color: color-mix(in srgb, var(--text) 22%, var(--bg)); transition: color .35s var(--ease); }
+  .js .statement__text .w.on { color: var(--text); }
+}
+
+/* 2. What I do: rows with title left, tools right */
+.does { list-style: none; margin: 0; padding: 0; border-top: var(--border); }
+.does__row {
+  display: grid;
+  gap: 4px 24px;
+  padding: 22px 0;
+  border-bottom: var(--border);
+}
+.does__row h3 { font-size: clamp(1.25rem, 2.4vw, 1.75rem); }
+.does__row p { color: var(--text-muted); }
+@media (min-width: 768px) {
+  .does__row { grid-template-columns: 1fr auto; align-items: baseline; }
+}
+
+/* 3. Floating pill nav */
+.nav--pill {
+  position: sticky;
+  top: 12px;
+  background: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: 0;
+}
+.nav--pill .nav__inner {
+  max-width: 720px;
+  height: 56px;
+  padding: 0 8px 0 20px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: var(--border);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+}
+.nav--pill .nav__links a { min-height: 40px; border-radius: 999px; }
+.nav--pill .nav__links a.nav__lang { border-radius: 999px; }
+@media (max-width: 767px) {
+  .nav--pill { padding-inline: 12px; }
+}
+
+/* 4. Slash labels on section titles */
+.slash { color: var(--accent-text); margin-right: .06em; font-weight: 400; }

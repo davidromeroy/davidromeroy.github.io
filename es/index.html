@@ -9,9 +9,9 @@
   <link rel="alternate" hreflang="en" href="../">
   <link rel="alternate" hreflang="es" href="./">
   <link rel="preload" href="../assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="stylesheet" href="../assets/css/site.css?v=3">
   <script>document.documentElement.classList.add('js')</script>
-  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/site.js?v=3" defer></script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -24,7 +24,7 @@
 
   <a class="skip" href="#main">Ir al contenido</a>
 
-  <header class="nav">
+  <header class="nav nav--pill">
     <div class="wrap nav__inner">
       <a class="nav__brand" href="#top">David Romero</a>
       <nav aria-label="Secciones">
@@ -55,8 +55,21 @@
       </figure>
     </section>
 
+    <section class="statement wrap" aria-label="Hago apps que corren en producción y robots que se mueven. Software y hardware, un solo sistema.">
+      <p class="statement__text" aria-hidden="true"><span class="w">Hago</span> <span class="w">apps</span> <span class="w">que</span> <span class="w">corren</span> <span class="w">en</span> <span class="w">producción</span> <span class="w">y</span> <span class="w">robots</span> <span class="w">que</span> <span class="w">se</span> <span class="w">mueven.</span> <span class="w">Software</span> <span class="w">y</span> <span class="w">hardware,</span> <span class="w">un</span> <span class="w">solo</span> <span class="w">sistema.</span></p>
+    </section>
+
+    <section class="section wrap" id="what" aria-labelledby="what-title">
+      <h2 id="what-title" data-reveal><span class="slash" aria-hidden="true">/</span>Lo que hago</h2>
+      <ul class="does" data-reveal>
+          <li class="does__row"><h3>Apps móviles</h3><p>Ionic, Capacitor, Angular</p></li>
+          <li class="does__row"><h3>Apps web</h3><p>React, Node.js, SQL Server</p></li>
+          <li class="does__row"><h3>Robótica y visión por computadora</h3><p>ROS 2, MoveIt 2, OpenCV</p></li>
+      </ul>
+    </section>
+
     <section class="section wrap" id="experience" aria-labelledby="experience-title">
-      <h2 id="experience-title" data-reveal>Experiencia</h2>
+      <h2 id="experience-title" data-reveal><span class="slash" aria-hidden="true">/</span>Experiencia</h2>
       <ol class="timeline">
         <li class="tl" data-reveal>
           <p class="tl__date">2025 - hoy</p>
@@ -106,7 +119,7 @@
     </section>
 
     <section class="section wrap" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title" data-reveal>Proyectos</h2>
+      <h2 id="projects-title" data-reveal><span class="slash" aria-hidden="true">/</span>Proyectos</h2>
       <div class="bento">
 
         <article class="card card--a" data-reveal>
@@ -164,7 +177,7 @@
 
     <section class="section wrap about" id="about" aria-labelledby="about-title">
       <div class="about__text" data-reveal>
-        <h2 id="about-title">Sobre mí</h2>
+        <h2 id="about-title"><span class="slash" aria-hidden="true">/</span>Sobre mí</h2>
         <p>Empecé diseñando robots y hoy hago software que corre en producción. La mecatrónica me enseñó que un sistema real es más que su código, por eso me gusta el trabajo donde el software se cruza con el hardware.</p>
         <p>Lo siguiente: profundizar en robótica y visión por computadora.</p>
       </div>
@@ -176,7 +189,7 @@
     </section>
 
     <section class="section wrap contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" data-reveal>Contacto</h2>
+      <h2 id="contact-title" data-reveal><span class="slash" aria-hidden="true">/</span>Contacto</h2>
       <p class="contact__lead" data-reveal>El correo es la forma más rápida de contactarme. CV completo a pedido.</p>
       <a class="contact__mail" href="mailto:daroyane@espol.edu.ec" data-reveal>
         <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>daroyane@espol.edu.ec

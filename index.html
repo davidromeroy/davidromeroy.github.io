@@ -9,9 +9,9 @@
   <link rel="alternate" hreflang="en" href="./">
   <link rel="alternate" hreflang="es" href="es/">
   <link rel="preload" href="assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/site.css?v=3">
   <script>document.documentElement.classList.add('js')</script>
-  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/site.js?v=3" defer></script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -24,7 +24,7 @@
 
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
+  <header class="nav nav--pill">
     <div class="wrap nav__inner">
       <a class="nav__brand" href="#top">David Romero</a>
       <nav aria-label="Sections">
@@ -55,8 +55,21 @@
       </figure>
     </section>
 
+    <section class="statement wrap" aria-label="I build apps that run in production and robots that move. Software and hardware, one system.">
+      <p class="statement__text" aria-hidden="true"><span class="w">I</span> <span class="w">build</span> <span class="w">apps</span> <span class="w">that</span> <span class="w">run</span> <span class="w">in</span> <span class="w">production</span> <span class="w">and</span> <span class="w">robots</span> <span class="w">that</span> <span class="w">move.</span> <span class="w">Software</span> <span class="w">and</span> <span class="w">hardware,</span> <span class="w">one</span> <span class="w">system.</span></p>
+    </section>
+
+    <section class="section wrap" id="what" aria-labelledby="what-title">
+      <h2 id="what-title" data-reveal><span class="slash" aria-hidden="true">/</span>What I do</h2>
+      <ul class="does" data-reveal>
+          <li class="does__row"><h3>Mobile apps</h3><p>Ionic, Capacitor, Angular</p></li>
+          <li class="does__row"><h3>Web apps</h3><p>React, Node.js, SQL Server</p></li>
+          <li class="does__row"><h3>Robotics and computer vision</h3><p>ROS 2, MoveIt 2, OpenCV</p></li>
+      </ul>
+    </section>
+
     <section class="section wrap" id="experience" aria-labelledby="experience-title">
-      <h2 id="experience-title" data-reveal>Experience</h2>
+      <h2 id="experience-title" data-reveal><span class="slash" aria-hidden="true">/</span>Experience</h2>
       <ol class="timeline">
         <li class="tl" data-reveal>
           <p class="tl__date">2025 - now</p>
@@ -106,7 +119,7 @@
     </section>
 
     <section class="section wrap" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title" data-reveal>Projects</h2>
+      <h2 id="projects-title" data-reveal><span class="slash" aria-hidden="true">/</span>Projects</h2>
       <div class="bento">
 
         <article class="card card--a" data-reveal>
@@ -164,7 +177,7 @@
 
     <section class="section wrap about" id="about" aria-labelledby="about-title">
       <div class="about__text" data-reveal>
-        <h2 id="about-title">About</h2>
+        <h2 id="about-title"><span class="slash" aria-hidden="true">/</span>About</h2>
         <p>I started out designing robots and now build software that runs in production. Mechatronics taught me that a real system is more than its code, so I like work where software meets hardware.</p>
         <p>Next, I want to go deeper into robotics and computer vision.</p>
       </div>
@@ -176,7 +189,7 @@
     </section>
 
     <section class="section wrap contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" data-reveal>Contact</h2>
+      <h2 id="contact-title" data-reveal><span class="slash" aria-hidden="true">/</span>Contact</h2>
       <p class="contact__lead" data-reveal>Email is the fastest way to reach me. Full CV on request.</p>
       <a class="contact__mail" href="mailto:daroyane@espol.edu.ec" data-reveal>
         <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>daroyane@espol.edu.ec
