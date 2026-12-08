@@ -389,12 +389,6 @@ section[id] { scroll-margin-top: 88px; }
 }
 .contact__links a:hover { border-color: var(--text-muted); }
 
-.footer {
-  padding-block: 32px 48px;
-  border-top: var(--border);
-  color: var(--text-muted);
-  font-size: .875rem;
-}
 
 /* Motion: rise 16px and fade, 700ms, staggered 80ms (only with JS and no reduced motion) */
 @media (prefers-reduced-motion: no-preference) {
@@ -437,19 +431,6 @@ section[id] { scroll-margin-top: 88px; }
 
 /* Ideas from the Majd reference (preview) */
 
-/* 1. Statement that lights up word by word with scroll */
-.statement { padding-block: 24px var(--section); }
-.statement__text {
-  font: 700 clamp(1.75rem, 4.2vw, 3.25rem)/1.15 var(--font-head);
-  letter-spacing: -0.02em;
-  max-width: 24ch;
-}
-.statement__text .w { color: var(--text); }
-@media (prefers-reduced-motion: no-preference) {
-  .js .statement__text .w { color: color-mix(in srgb, var(--text) 22%, var(--bg)); transition: color .35s var(--ease); }
-  .js .statement__text .w.on { color: var(--text); }
-}
-
 /* 2. What I do: rows with title left, tools right */
 .does { list-style: none; margin: 0; padding: 0; border-top: var(--border); }
 .does__row {
@@ -464,31 +445,48 @@ section[id] { scroll-margin-top: 88px; }
   .does__row { grid-template-columns: 1fr auto; align-items: baseline; }
 }
 
-/* 3. Floating pill nav */
-.nav--pill {
-  position: sticky;
-  top: 12px;
-  background: none;
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-  border-bottom: 0;
+/* Footer: claim, links, contact, and ROMEROY as a dark watermark cut by the page edge */
+.foot {
+  margin-top: var(--section);
+  background: color-mix(in srgb, var(--bg) 70%, #000);
+  border-top: var(--border);
+  overflow: hidden;
 }
-.nav--pill .nav__inner {
-  max-width: 720px;
-  height: 56px;
-  padding: 0 8px 0 20px;
-  background: color-mix(in srgb, var(--surface) 88%, transparent);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: var(--border);
-  border-radius: 999px;
-  box-shadow: var(--shadow);
+.foot__grid { display: grid; gap: 40px; padding-block: 72px 40px; }
+.foot__claim {
+  font: 700 clamp(2rem, 4.6vw, 3.5rem)/1.05 var(--font-head);
+  letter-spacing: -0.02em;
+  max-width: 12ch;
 }
-.nav--pill .nav__links a { min-height: 40px; border-radius: 999px; }
-.nav--pill .nav__links a.nav__lang { border-radius: 999px; }
-@media (max-width: 767px) {
-  .nav--pill { padding-inline: 12px; }
+.foot__col { display: grid; gap: 10px; align-content: start; }
+.foot__label { font: 500 1.25rem/1.2 var(--font-head); margin-bottom: 6px; }
+.foot__col > a { color: var(--text); text-decoration: none; width: fit-content; }
+.foot__col > a:hover { color: var(--accent-text); }
+.foot__pills { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.foot__pills a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-sm);
+  background: var(--text);
+  color: var(--bg);
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity .2s var(--ease);
 }
-
-/* 4. Slash labels on section titles */
-.slash { color: var(--accent-text); margin-right: .06em; font-weight: 400; }
+.foot__pills a:hover { opacity: .85; }
+.foot__copy { color: var(--text-muted); font-size: .875rem; padding-bottom: 8px; }
+.foot__word {
+  margin: 0;
+  font: 700 22.5vw/.78 var(--font-head);
+  letter-spacing: -0.045em;
+  text-align: center;
+  white-space: nowrap;
+  color: color-mix(in srgb, var(--text) 12%, transparent);
+  margin-bottom: -0.1em;
+  user-select: none;
+}
+@media (min-width: 900px) {
+  .foot__grid { grid-template-columns: 1.3fr 1fr 1fr; padding-top: 96px; }
+}
