@@ -235,7 +235,7 @@ section[id] { scroll-margin-top: 88px; }
   display: grid;
   gap: 8px;
   padding-left: 40px;
-  padding-bottom: 48px;
+  padding-bottom: 28px;
 }
 .tl:last-child { padding-bottom: 0; }
 .tl::before {
@@ -253,11 +253,13 @@ section[id] { scroll-margin-top: 88px; }
   font: 700 0.9375rem/1.4 var(--font-head);
   color: var(--text-muted);
 }
+.tl__body { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 12px; }
+.tl__body > ul { flex-basis: 100%; }
 .tl__body h3 { font-size: clamp(1.25rem, 2.2vw, 1.5rem); }
-.tl__where { color: var(--text-muted); margin-top: 4px; }
+.tl__where { color: var(--text-muted); }
 .tl__roles {
   list-style: none;
-  margin: 16px 0 0;
+  margin: 8px 0 0;
   padding: 0;
   display: grid;
   gap: 4px;
@@ -265,11 +267,11 @@ section[id] { scroll-margin-top: 88px; }
 .tl__roles li { display: flex; flex-wrap: wrap; gap: 4px 12px; font-weight: 600; }
 .tl__roles .muted { font-weight: 400; }
 .tl__points {
-  margin: 16px 0 0;
+  margin: 8px 0 0;
   padding-left: 18px;
-  max-width: 66ch;
+  max-width: 90ch;
   display: grid;
-  gap: 8px;
+  gap: 4px;
 }
 .tl__points li::marker { color: var(--text-muted); }
 
