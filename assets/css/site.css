@@ -280,7 +280,7 @@ section[id] { scroll-margin-top: 88px; }
   .tl__date { text-align: right; padding-top: 2px; }
 }
 
-/* Projects: bento of exactly five cells */
+/* Projects: bento of exactly six cells */
 .bento { display: grid; gap: 20px; }
 .card {
   background: var(--surface);
@@ -334,15 +334,15 @@ section[id] { scroll-margin-top: 88px; }
   .card--b { grid-column: span 2; }
   .card--c { grid-column: span 2; }
   .card--d { grid-column: span 4; }
-  .card--e { grid-column: span 6; }
+  .card--e, .card--f { grid-column: span 6; }
   .card--a .card__img, .card--b .card__img, .card--c .card__img, .card--d .card__img {
     aspect-ratio: auto;
     height: 300px;
   }
   .card--a .card__img { object-position: top center; }
-  .card--e .card__link, .card--e { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
-  .card--e .card__img { height: 100%; aspect-ratio: auto; min-height: 300px; }
-  .card--e .card__body { padding: 40px; }
+  .card--e, .card--f .card__link { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+  .card--e .card__img, .card--f .card__img { height: 100%; aspect-ratio: auto; min-height: 300px; }
+  .card--e .card__body, .card--f .card__body { padding: 40px; }
 }
 
 /* About */
